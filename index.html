@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML SISTEMATICO</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-color: #fff;
+    }
+    header {
+      background: linear-gradient(to right, skyblue, mediumpurple, skyblue, mediumpurple);
+      animation: fondoAni 15s ease infinite;
+      background-size: 300% 300%;
+      text-align: center;
+      font-family: Arial black;
+      height: 80px;
+      width: 100%;
+    }
+    @keyframes fondoAni {
+      0% { background-position: 0% 50% }
+      50% { background-position: 100% 50% }
+      100% { background-position: 0% 50% }
+    }
+    ul, ol {
+      list-style: none;
+    }
+    .nav {
+      width: 500px;
+      margin: auto;
+    }
+    .nav > li {
+      float: left;
+      position: relative;
+    }
+    .nav li a {
+      background-color: #000;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 12px;
+      display: block;
+    }
+    .nav li a:hover {
+      background: linear-gradient(to right, pink, aqua);
+      transform: scale(1.08);
+      color: #0e0e0e;
+    }
+    .nav li ul {
+      display: none;
+      position: absolute;
+      min-width: 140px;
+      z-index: 1000;
+    }
+    .nav li:hover ul {
+      display: block;
+    }
+    .nav li ul li {
+      position: relative;
+    }
+    nav {
+      border: 1px solid black;
+      background-color: #000;
+      text-align: center;
+      font-family: Arial black;
+      height: auto;
+      width: 100%;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+    main {
+      text-align: center;
+      font-family: Arial black;
+      min-height: calc(100vh - 100px);
+      width: 100%;
+      margin-bottom: 10px;
+      display: flex;
+      flex-wrap: wrap;
+    }
+    article {
+      margin: 15px;
+      border-radius: 20px;
+      background: linear-gradient(to right, skyblue, mediumpurple, skyblue, mediumpurple);
+      text-align: justify;
+      font-family: Arial black;
+      width: 75%;
+      min-height: 90%;
+      margin-bottom: 10px;
+    }
+    section {
+      border-radius: 20px;
+      background-color: #FFB6C1;
+      text-align: justify;
+      font-family: Arial black;
+      min-height: 21.5% auto;
+      width: 90%;
+      margin: 20px auto;
+    }
+    aside {
+      border-radius: 10px;
+      text-align: left;
+      font-family: Arial black;
+      min-height: 65%;
+      width: 20%;
+      margin-bottom: 10px;
+      margin-left: 15px;
+      padding-top: 10px;
+      position: fixed;
+      right: 0;
+      padding-left: 15px;
+      background-color: #f8f8f8;
+    }
+    img {
+      max-width: 90%;
+      height: auto;
+      border-radius: 5px;
+      box-shadow: gray 5px 5px 10px;
+    }
+    footer {
+      border: 1px solid black;
+      background: linear-gradient(to right, skyblue, mediumpurple, skyblue, mediumpurple);
+      text-align: center;
+      font-family: Arial black;
+      min-height: 50px;
+      width: 100%;
+      margin-bottom: 30px;
+      text-shadow: 5px 5px 5px gray;
+    }
+    a {
+      text-decoration: none;
+      color: black;
+      padding-left: 20px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .nav {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .nav > li {
+        float: none;
+        width: 100%;
+      }
+      .nav li ul {
+        position: static;
+      }
+      main {
+        flex-direction: column;
+      }
+      article {
+        width: 95%;
+      }
+      aside {
+        position: static;
+        width: 90%;
+        margin: 10px auto;
+      }
+      section {
+        width: 90%;
+      }
+      header, nav, footer {
+        height: auto;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1, h2, h3, h4 {
+        font-size: 1rem;
+      }
+      .nav li a {
+        font-size: 14px;
+      }
+      aside {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>MI PASAPORTE AL EXITO LCM</h2>
+    BACHILLERATO EN COMPUTACION CON ORIENTACION CIENTIFICA
+  </header>
+
+  <nav>
+    <ul class="nav">
+      <li><a href="#nuevo">Inicio</a></li>
+      <li><a href="#ini">Sobre la carrera</a></li>
+      <li><a href="#">Cursos</a>
+        <ul>
+          <li><a href="#ef">Educacion Fisica</a></li>
+          <li><a href="#it">Ingles tecnico</a></li>
+          <li><a href="#ci">Computacion / instalacion de software</a></li>
+          <li><a href="#cl">Comunicacion y lenguaje</a></li>
+          <li><a href="#ff">Fisica Fundamental</a></li>
+          <li><a href="#ma">Matematica</a></li>
+          <li><a href="#cg">Contabilidad</a></li>
+          <li><a href="#es">Estudios Sociales</a></li>
+          <li><a href="#pr">Programacion</a></li>
+          <li><a href="#ee">Estadistica</a></li>
+        </ul>
+      </li>
+      <li><a href="#con">Logo</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <article>
+      <section id="ini">
+        <h1 id="sn">SOBRE NOSOTROS</h1>
+        <h2 id="mis">Bachillerato en computacio con orientacion cientifica</h2>
+        <p>La carrera trata de ...<br>La carrera de Bachillerato en Computación dota a los estudiantes de habilidades en informática, programación, mantenimiento de equipos y ciberseguridad, preparando para el uso responsable y crítico de la tecnología. </p>
+        <center><img src="https://practicasupervisadacercado.wordpress.com/wp-content/uploads/2021/09/bachillerato-orientacion-comercial-1.jpg?w=500"></center><br>
+      </section>
+      <section id="pro">
+        <h1 id="car">Cursos</h1>
+        <hr><br>
+        <h2 id="ef">Educacion Fisica</h2><br>
+        <p>Este curso trata de...<br>La Educación Física trata sobre el desarrollo integral de las personas a través del movimiento corporal, el juego y el deporte, buscando mejorar la salud física y mental, desarrollar habilidades motrices, fomentar valores como el trabajo en equipo y la disciplina, y promover hábitos de vida saludables.</p>
+        <center><img src="https://www.redem.org/wp-content/uploads/2024/08/FOYFNYKTHVAWNPOJGCOBWKJTEM.webp"> </center><br>
+        <hr>
+        <h2 id="it">Ingles Tecnico</h2><br>
+        <p>Este curso trata de...<br>El inglés técnico consiste en el uso de vocabulario, expresiones y estructuras gramaticales específicas de un campo profesional o industrial, como ingeniería, medicina o finanzas, para comunicarse de forma precisa y eficiente en contextos laborales internacionales.</p>
+        <center><img src="https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/blogs/2147738184/images/6537ac4-44b3-a8dc-82de-37a05c0341_7454886.jpg"> </center><br>
+        <hr>
+        <h2 id="ic">Computacion/instalacion de sofware</h2><br>
+        <p>Este curso trata de...<br>La computación es la ciencia que se encarga de crear, desarrollar y estudiar sistemas informáticos (hardware y software) para procesar datos automáticamente, mientras que la instalación de software es el proceso de transferir y configurar un programa informático en un dispositivo, como una computadora, para que pueda ser ejecutado y utilizado para sus tareas específicas. </p>
+        <center><img src="https://www.aulasinteractivas.es/wp-content/uploads/instalacion-ordenador-850x491.jpg"> </center><br>
+        <hr>
+        <h2 id="cl">Comunicacion y lenguaje</h2><br>
+        <p>Este curso trata de ...<br>Comunicación y Lenguaje trata sobre cómo los seres humanos intercambian información y se relacionan utilizando sistemas de signos, como las palabras (verbal) o gestos (no verbal), para construir significados y interactuar en contextos sociales.</p>
+        <center><img src="https://www.educarchile.cl/sites/default/files/styles/style_image_slider_multimedia/public/2019-11/dialogo-educarchile_0.png?itok=Jvc1e1TU"> </center><br>
+        <hr>
+        <h2 id="ff">Fisica Fundamental</h2><br>
+        <p>Este curso trata de...<br>La física fundamental es la rama de la física que estudia las leyes y fenómenos más básicos del universo, como la materia, la energía, el movimiento, el tiempo y el espacio, buscando los principios subyacentes que rigen el cosmos.</p>
+        <center><img src="https://tomi-digital-resources.storage.googleapis.com/images/classes/lessons/lsn-48101-5f304750111b2.jpeg"> </center><br>
+        <hr>
+        <h2 id="ma">Matematica</h2><br>
+        <p>Este curso trata de...<br>Las matemáticas son la ciencia que estudia el orden, la estructura y los patrones. Sus principales ramas incluyen la aritmética (números y operaciones), la geometría (figuras y espacio), el álgebra (símbolos y estructuras), el cálculo (cambio y dinámica), la estadística y probabilidad (análisis de datos) y la trigonometría (relaciones entre ángulos y lados). </p>
+        <center><img src="https://i.pinimg.com/736x/11/95/73/11957364e71a038fcd17e9a87ae88fad.jpg"> </center><br>
+        <hr>
+        <h2 id="cg">Contabilidad</h2><br>
+        <p>Este curso trata de...<br>La contabilidad es una disciplina que registra, analiza y comunica información financiera para conocer la situación económica de una entidad, permitiendo la toma de decisiones estratégicas, el cumplimiento de obligaciones fiscales y la evaluación del rendimiento. Su objetivo principal es proporcionar datos claros y organizados sobre ingresos, gastos, patrimonio y resultados de una empresa. </p>
+        <center><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpSNUwfO7VtFls59UYGmDvcj2LOV2n4qqyYA&s"> </center><br>
+        <hr>
+        <h2 id="es">Estudios sociales</h2><br>
+        <p>Este curso trata de...<br>Las ciencias sociales estudian el comportamiento humano, la sociedad y la cultura, incluyendo disciplinas como Antropología, Sociología, Historia, Geografía, Ciencia Política, Economía, Psicología y Derecho. Estas disciplinas analizan cómo las personas interactúan, se organizan, crean cultura y se comportan dentro de distintos contextos sociales e históricos. </p>
+        <center><img src="https://images.vexels.com/media/users/3/197058/raw/15626d7a0d8a12c8d255da606cade743-conjunto-de-ilustracion-de-elementos-de-estudios-sociales.jpg"> </center><br>
+        <hr>
+        <h2 id="pr">Programacion</h2><br>
+        <p>Este curso trata de...<br>La programación es el proceso de escribir un conjunto de instrucciones en un lenguaje de programación para que una computadora o dispositivo realice una tarea específica. Este proceso permite crear programas, aplicaciones, software, e incluso controlar robots y sistemas complejos. </p>
+        <center><img src="https://concepto.de/wp-content/uploads/2014/08/programacion-2-e1551291144973.jpg"> </center><br>
+        <hr>
+        <h2 id="ee">Estadistica</h2><br>
+        <p>Este curso trata de...<br>La estadística es la rama de las matemáticas que estudia cómo recopilar, organizar, analizar e interpretar datos para comprender fenómenos, tomar decisiones y hacer predicciones. Se divide en estadística descriptiva, que resume y presenta datos mediante tablas y gráficos, y estadística inferencial, que usa datos de una muestra para sacar conclusiones sobre una población más grande. </p>
+        <center><img src="https://unade.edu.mx/wp-content/uploads/2025/09/estadistica_descriptiva.jpg"> </center><br>
+      </section>
+    </article>
+
+    <aside>
+      <center>
+        <h3 class="barral">Contenido Relacionado</h3>
+        <hr><br>
+        <h4>LICEO COMPU-MARKET</h4>
+      </center>
+      <br><br>
+      <ol>
+        <li><a href="https://www.waze.com/es-419/live-map/directions/liceo-compu-market-4a-avenida-29-villa-nueva?to=place.w.176554129.1765606829.10178819" target="_blank">Ubicación LCM</a></li>
+        <li><a href="https://liceocompumarket.wordpress.com/about/" target="_blank">Historia LCM</a></li>
+        <li><a href="https://www.facebook.com/LiceoCM/?locale=es_LA" target="_blank">Facebook LCM</a></li>
+      </ol>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="piepag">
+      <h1>Liceo Compu-Market</h1>
+      <h2>4ta Avenida 6-29 Z.1. Villa Nueva, Guatemala</h2>
+      <h2>Teléfono: 6636 0705</h2>
+      <h2>Tu pasaporte al éxito</h2>
+    </div>
+  </footer>
+</body>
+</html>
